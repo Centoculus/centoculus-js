@@ -1,0 +1,52 @@
+{
+  "name": "@centoculus/sdk",
+  "version": "0.1.0",
+  "description": "Official TypeScript/JavaScript SDK and CLI for the Centoculus monitoring API",
+  "license": "MIT",
+  "author": "Centoculus",
+  "homepage": "https://centoculus.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/centoculus/centoculus-js.git"
+  },
+  "keywords": ["centoculus", "monitoring", "uptime", "status-page", "deployments", "sdk", "cli"],
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "centoculus": "./dist/cli.js"
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "engines": {
+    "node": ">=18"
+  },
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "generate": "node scripts/generate.mjs",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "openapi-typescript": "^7.4.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
