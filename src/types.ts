@@ -25,7 +25,8 @@ export type StatusPageNotice = Schemas['StatusPageNotice'];
 export type StatusPageNoticeInput = Schemas['StatusPageNoticeRequest'];
 
 export type Incident = Schemas['IncidentResource'];
-export type IncidentDetail = Data<'v1.incidents.show'>;
+/** The incident with its timeline, probable cause and the deploys shortly before it began. */
+export type IncidentDetail = Incident & Data<'v1.incidents.show'>;
 
 export type NotificationChannel = Schemas['NotificationChannelResource'];
 export type NotificationChannelCreate = Schemas['NotificationChannelRequest'];
