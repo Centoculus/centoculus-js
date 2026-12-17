@@ -7,7 +7,7 @@
   "homepage": "https://centoculus.com",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/centoculus/centoculus-js.git"
+    "url": "git+https://github.com/Centoculus/centoculus-js.git"
   },
   "keywords": [
     "centoculus",
