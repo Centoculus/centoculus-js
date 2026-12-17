@@ -1,6 +1,6 @@
 {
   "name": "@centoculus/sdk",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Official TypeScript/JavaScript SDK and CLI for the Centoculus monitoring API",
   "license": "MIT",
   "author": "Centoculus",
@@ -9,7 +9,15 @@
     "type": "git",
     "url": "git+https://github.com/centoculus/centoculus-js.git"
   },
-  "keywords": ["centoculus", "monitoring", "uptime", "status-page", "deployments", "sdk", "cli"],
+  "keywords": [
+    "centoculus",
+    "monitoring",
+    "uptime",
+    "status-page",
+    "deployments",
+    "sdk",
+    "cli"
+  ],
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
@@ -30,7 +38,11 @@
   "bin": {
     "centoculus": "./dist/cli.js"
   },
-  "files": ["dist", "README.md", "LICENSE"],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
   "engines": {
     "node": ">=18"
   },
