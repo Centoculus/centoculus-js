@@ -10,7 +10,7 @@ npm install @centoculus/sdk
 
 ## Quick start
 
-Create an API token in the app under **Settings → API tokens** and give it the scopes you need
+Create an API token in the app under **My account → API tokens** and give it the scopes you need
 (for example `deployments:write` for a CI pipeline).
 
 ```ts
